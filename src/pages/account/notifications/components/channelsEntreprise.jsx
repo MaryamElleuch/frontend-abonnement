@@ -15,6 +15,11 @@ const initialForm = {
   email: '',
   telephone: '',
   logo: '',
+
+  iban: '',
+  nomBanque: '',
+  titulaireCompte: '',
+  bic: '',
 };
 
 const ChannelsEntreprise = () => {
@@ -51,6 +56,10 @@ const ChannelsEntreprise = () => {
       email: data?.email || '',
       telephone: data?.telephone || '',
       logo: data?.logo || '',
+       iban: data?.iban || '',
+  nomBanque: data?.nomBanque || '',
+  titulaireCompte: data?.titulaireCompte || '',
+  bic: data?.bic || '',
     });
   };
 
@@ -103,7 +112,10 @@ const ChannelsEntreprise = () => {
       formData.append('nom', form.nom);
       formData.append('email', form.email);
       formData.append('telephone', form.telephone);
-
+      formData.append('iban', form.iban);
+formData.append('nomBanque', form.nomBanque);
+formData.append('titulaireCompte', form.titulaireCompte);
+formData.append('bic', form.bic);
       if (logoFile) {
         formData.append('logo', logoFile);
       }
@@ -251,7 +263,47 @@ const ChannelsEntreprise = () => {
           type="tel"
           onChange={(value) => handleChange('telephone', value)}
         />
+        <div className="border-t pt-6">
+  <h3 className="mb-5 text-lg font-semibold text-slate-900">
+    Informations bancaires
+  </h3>
 
+  <div className="space-y-5">
+
+    <InfoField
+      label="Nom de la banque"
+      icon={Building}
+      value={form.nomBanque}
+      disabled={!editing}
+      onChange={(value) => handleChange('nomBanque', value)}
+    />
+
+    <InfoField
+      label="Titulaire du compte"
+      icon={Building}
+      value={form.titulaireCompte}
+      disabled={!editing}
+      onChange={(value) => handleChange('titulaireCompte', value)}
+    />
+
+    <InfoField
+      label="IBAN"
+      icon={Building}
+      value={form.iban}
+      disabled={!editing}
+      onChange={(value) => handleChange('iban', value)}
+    />
+
+    <InfoField
+      label="BIC"
+      icon={Building}
+      value={form.bic}
+      disabled={!editing}
+      onChange={(value) => handleChange('bic', value)}
+    />
+
+  </div>
+</div>
         {!editing && (
           <div className="rounded-2xl bg-slate-50 px-4 py-3 text-sm text-slate-500">
             Cliquez sur <span className="font-medium">Modifier</span> pour mettre

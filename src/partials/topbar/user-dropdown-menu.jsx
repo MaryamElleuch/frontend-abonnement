@@ -524,7 +524,7 @@ const handleLogout = () => {
         <DropdownMenuSeparator />
 
         {/* PROFILE */}
-        <DropdownMenuItem asChild>
+        {/* <DropdownMenuItem asChild>
           <Link
             to="/account/home/user-profile"
             className="flex items-center gap-2"
@@ -532,7 +532,7 @@ const handleLogout = () => {
             <UserCircle />
             Profile
           </Link>
-        </DropdownMenuItem>
+        </DropdownMenuItem> */}
 
         <DropdownMenuSeparator />
 

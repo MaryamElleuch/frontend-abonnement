@@ -663,6 +663,10 @@ export const MENU_SIDEBAR = [
       { title: 'Dashboard', path: '/store-admin/dashboard' },
       { title: 'Entreprises', path: '/store-admin/entreprises' },
       { title: 'Offres', path: '/store-admin/offres' },
+      {
+  title: 'Payouts',
+  path: '/store-admin/payouts',
+},
       // {
       //   title: 'Entreprise sélectionnée',
       //   icon: Building,
@@ -722,6 +726,10 @@ export const MENU_SIDEBAR = [
             title: 'Factures clients',
             path: '/entreprise/factures-clients',
           },
+             {
+      title: 'Mes payouts',
+      path: '/entreprise/mes-payouts',
+    },
         ],
       },
     ],

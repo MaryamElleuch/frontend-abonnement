@@ -204,14 +204,14 @@ const PlansEntreprise = () => {
           </p>
         </div>
 
-        <Button
+        {/* <Button
           variant="outline"
           onClick={handleViewBilling}
           className="h-11 rounded-xl px-5 shadow-sm"
         >
           <ReceiptText className="size-4" />
           Historique de facturation
-        </Button>
+        </Button> */}
       </div>
 
       <div className="overflow-x-auto rounded-3xl border border-border/60 bg-card shadow-sm">

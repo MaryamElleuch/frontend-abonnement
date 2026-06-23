@@ -73,7 +73,7 @@ import { ProfileDefaultPage as PublicProfileDefaultPage } from '@/pages/public-p
 import { ProfileCompanyPage as PublicProfileCompanyPage } from '@/pages/public-profile/profiles/company';
 import { ProjectColumn2Page as PublicProfileProjectsPage } from '@/pages/public-profile/projects';
 import { CampaignsCardPage as PublicProfileCampaignsPage } from '@/pages/public-profile/campaigns';
-
+import PayoutsPage from '@/pages/store-admin/dashboard/PayoutsPage';
 import { NetworkGetStartedPage } from '@/pages/network';
 import {
   NetworkAuthorPage,
@@ -87,6 +87,9 @@ import { Invoicing, Plan } from '../pages/account/billing/basic/components';
 import { AccountTeamInfoContent } from '../pages/account/members/team-info/account-basic-content';
 import { ArrowLeft } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import PayoutDetailPage from '../pages/store-admin/dashboard/PayoutDetailPage';
+import MesPayoutsPage from '../pages/store-admin/dashboard/MesPayouts';
+
 function RoleHomeRedirect() {
   const { role } = useAuth();
 
@@ -218,6 +221,9 @@ function HomePageRedirect() {
           <Route path="dashboard" element={<DashboardPage />} />
           <Route path="entreprises" element={<AccountTeamMembersPage />} />
           <Route path="offres" element={<Plans />} />
+          <Route path="payouts" element={<PayoutsPage />} />
+          <Route path="payouts/:id" element={<PayoutDetailPage />} />
+
           <Route path="inventory/all-products" element={<AllProductsPage />} />
         </Route>
       </Route>
@@ -237,7 +243,7 @@ function HomePageRedirect() {
          <Route path="mes-clients" element={<AccountTeamInfoContent />} />
 <Route path="abonnements-clients" element={<AbonnementsClientsPage />} />
 <Route path="factures-clients" element={<FacturesClientsPage />} />
-
+<Route path="mes-payouts" element={<MesPayoutsPage />} />
 <Route path="page-publique" element={<EntreprisePagePubliqueEdit />} />
         </Route>
       </Route>
